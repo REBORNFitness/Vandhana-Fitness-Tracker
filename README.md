@@ -1,0 +1,1 @@
+One thing to note: localStorage saves data in the browser the file is opened in. If Vandhana uses it on her phone and then on a laptop, progress won't sync between devices. If you'd like cross-device sync, let me know — I can add a simple export/import JSON button so she can back up and restore her data anytime.
